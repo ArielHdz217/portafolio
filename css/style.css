@@ -1,0 +1,191 @@
+/* 23415082600055 Ariel Alejandra Hernández Rodríguez No.13 */
+/* 🎨 Paleta: azules suaves y blancos con estilo limpio y pastel */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom, #e0f2fe, #bfdbfe);
+  color: #1e3a8a;
+  text-align: center;
+}
+
+/* 🌸 Encabezado */
+header {
+  background-color: #93c5fd;
+  padding: 20px 0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0;
+  color: #1e40af;
+  font-size: 2em;
+  letter-spacing: 1px;
+}
+
+/* 🌼 Menú de navegación */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #1e3a8a;
+  background: #bfdbfe;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #60a5fa;
+  color: white;
+  box-shadow: 0 0 10px #a5d8ff;
+}
+
+/* 🌷 Contenido principal */
+.contenido {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* 🩵 Galería o secciones de imágenes */
+.galeria, .imagenes {
+  display: grid;
+  grid-template-columns: repeat(3, 2fr);
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+.galeria img, .imagenes img {
+  width: 90%;
+  border-radius: 15px;
+  border: 3px solid #bfdbfe;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover, .imagenes img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Texto descriptivo debajo de grupos de imágenes */
+.texto-grupo {
+  color: #1e40af;
+  font-size: 1em;
+  background-color: #e0f2fe;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin: 10px 20px;
+}
+
+/* 💫 Contacto */
+.contacto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 30px 20px;
+}
+
+.contacto .info {
+  max-width: 400px;
+  text-align: left;
+}
+
+.contacto h2 {
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.contacto .datos p {
+  margin: 8px 0;
+  font-size: 1em;
+}
+
+.contacto .datos a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contacto .datos a:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+.mapa iframe {
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* 🌈 Información con imagen */
+.info-con-imagen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.info-con-imagen img {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid #93c5fd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* 🌸 Enlaces debajo de las imágenes (páginas web) */
+.item a {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: #93c5fd;
+  color: #1e3a8a;
+  padding: 8px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: all 0.3s ease;
+}
+
+.item a:hover {
+  background-color: #60a5fa;
+  color: white;
+}
+
+/* ✨ Pie de página */
+footer {
+  background-color: #93c5fd;
+  color: #1e3a8a;
+  padding: 15px;
+  font-size: 0.9em;
+  font-weight: 500;
+  border-top: 2px solid #60a5fa;
+  box-shadow: 0 -3px 8px rgba(0,0,0,0.05);
+}
+
+/* 🌟 Decoración con estrellas suaves */
+body::after {
+  content: "✰ ✰ ✰";
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  font-size: 1.5em;
+  color: #bfdbfe;
+  opacity: 0.6;
+  pointer-events: none;
+}
